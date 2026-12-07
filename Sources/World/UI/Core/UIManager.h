@@ -29,6 +29,10 @@ namespace UI
 		void Init() override {}
 		void Update() override {}
 
+		/// <summary>
+		/// 入力処理を行う
+		/// </summary>
+		/// <param name="input"></param>
 		void ProcessInput(const Input::UIInputState& input);
 
 		/// <summary>
@@ -55,7 +59,10 @@ namespace UI
 		template <class T>
 		requires std::derived_from<T, Screen>
 		void DeleteScreenFromPool();
-
+		
+		/// <summary>
+		/// コマンドを取得し、初期値へ戻す
+		/// </summary>
 		Command ConsumeCommand();
 
 	private:

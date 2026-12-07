@@ -36,8 +36,15 @@ public:
 	std::vector<Collision::RaycastResult> Raycast(const Collision::Ray& ray);
 	std::vector<Collision::RaycastResult> Raycast(const Collision::Ray& ray, std::function<bool(Collider3D*)> pred);
 
+	/// <summary>
+	/// 衝突検知を行うリストに登録する
+	/// </summary>
+	/// <param name="collider">登録したいコライダ</param>
 	void Register(Collider3D* collider);
-
+	/// <summary>
+	/// 衝突検知を行うリストから登録解除する
+	/// </summary>
+	/// <param name="collider">登録解除したいコライダ</param>
 	void Unregister(Collider3D* collider);
 
 	static CollisionManager& GetInstance();

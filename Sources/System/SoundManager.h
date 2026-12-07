@@ -24,12 +24,26 @@ public:
 
 	~SoundManager() = default;
 
+	/// <summary>
+	/// クロスフェード処理を行う
+	/// </summary>
 	void Update();
 
+	/// <summary>
+	/// 効果音 (ループしない音) を再生する
+	/// </summary>
+	/// <param name="sound">音のリソース</param>
 	void PlaySe(std::shared_ptr<Resource::ResourceBase> sound);
-
+	
+	/// <summary>
+	/// BGM (ループする音) を再生する
+	/// </summary>
+	/// <param name="sound">音のリソース</param>
 	void PlayBGM(std::shared_ptr<Resource::ResourceBase> bgm);
 
+	/// <summary>
+	/// 再生中のBGMを停止する
+	/// </summary>
 	void StopBGM();
 
 	static SoundManager& GetInstance();

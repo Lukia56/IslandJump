@@ -34,12 +34,24 @@ public:
 	Transform(GameObject* owner);
 	~Transform();
 
+	/// <summary>
+	/// 座標を移動させる
+	/// </summary>
+	/// <param name="translation">移動量</param>
 	void Translate(const Vector3& translation);
 	void Translate(float x, float y, float z);
 
+	/// <summary>
+	/// ラジアン角で指定して回転させる
+	/// </summary>
+	/// <param name="angle">回転量 (ラジアン角)</param>
 	void RotateRad(const Vector3& angle);
 	void RotateRad(float x, float y, float z);
 
+	/// <summary>
+	/// デグリー角で指定して回転させる
+	/// </summary>
+	/// <param name="angle">回転量 (デグリー角)</param>
 	void RotateDeg(const Vector3& angle);
 	void RotateDeg(float x, float y, float z);
 
@@ -71,6 +83,10 @@ public:
 
 public:
 	
+	/// <summary>
+	/// 角度をデグリー角に変換してから取得
+	/// </summary>
+	/// <returns>デグリー角の角度</returns>
 	Vector3 GetRotationAsDeg() const;
 	void SetRotationAsDeg(const Vector3& angle);
 

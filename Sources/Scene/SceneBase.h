@@ -19,13 +19,34 @@ public:
 	SceneBase();
 	virtual ~SceneBase();
 
+	/// <summary>
+	/// 初期化処理
+	/// シーン遷移を開始するときに呼ばれる
+	/// </summary>
 	void Init();
+	/// <summary>
+	/// 終了処理
+	/// シーン遷移が開始するときに呼ばれる
+	/// </summary>
 	void Finalize();
 
+	/// <summary>
+	/// 更新処理
+	/// </summary>
+	/// <returns></returns>
 	std::unique_ptr<SceneBase> Update();
+	/// <summary>
+	/// 衝突検知を行う前に呼ばれる
+	/// </summary>
 	void PhysicsUpdate();
 
+	/// <summary>
+	/// 描画処理
+	/// </summary>
 	void Draw();
+	/// <summary>
+	/// ImGui等のデバッグ用描画処理
+	/// </summary>
 	void DebugDraw();
 
 public:

@@ -2,6 +2,9 @@
 
 #include <chrono>
 
+/// <summary>
+/// 時間計算を行う
+/// </summary>
 class TimeManager
 {
 public:
@@ -17,10 +20,19 @@ public:
 
 public:
 
+	/// <summary>
+	/// 前回のフレームから経過した時間を、タイムスケールを適用して取得する
+	/// </summary>
 	static float GetDeltaTime() { return mDeltaTime; }
 
+	/// <summary>
+	/// 現在の設定されているFPSの固定の1フレームの時間
+	/// </summary>
 	static long GetFixedDeltaTimeMs() { return mFixedDeltaTimeMs; }
 
+	/// <summary>
+	/// 前回のフレームから経過した時間を、タイムスケールを適用せずに取得する
+	/// </summary>
 	static float GetRawDeltaTime() { return mRawDeltaTime; }
 
 	static float GetTimeScale() { return mTimeScale; }

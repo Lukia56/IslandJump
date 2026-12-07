@@ -34,12 +34,24 @@ public:
 	/// </summary>
 	virtual void Init() = 0;
 
+	/// <summary>
+	/// 解放される前に呼び出される
+	/// </summary>
 	virtual void Finalize() {};
 
+	/// <summary>
+	/// 毎フレーム呼ばれる更新処理
+	/// </summary>
 	virtual void Update() = 0;
 
+	/// <summary>
+	/// 衝突検知前に呼び出される
+	/// </summary>
 	virtual void PhysicsUpdate() {};
 
+	/// <summary>
+	/// 描画処理を行う
+	/// </summary>
 	virtual void Draw() {};
 
 	/// <summary>
@@ -60,6 +72,12 @@ public:
 	/// <returns>自身を削除するならtrue</returns>
 	bool CheckDestroy();
 
+	/// <summary>
+	/// 衝突が発生した場合に呼び出される
+	/// </summary>
+	/// <param name="result">衝突結果情報</param>
+	/// <param name="myCollider">自身のコライダ</param>
+	/// <param name="oppCollider">相手のコライダ</param>
 	virtual void ResolveCollision(const Collision::Result& result, const Collider3D* myCollider, const Collider3D* oppCollider) {}
 
 	/// <summary>
@@ -110,6 +128,9 @@ private:
 	/// </summary>
 	bool mIsActive;
 
+	/// <summary>
+	/// 衝突検知時などでダウンキャストせずにオブジェクトを識別する為に使用
+	/// </summary>
 	Tag mTag;
 };
 

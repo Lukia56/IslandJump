@@ -29,6 +29,9 @@ public:
 	~ResourceManager() = default;
 
 	void Initialize();
+	/// <summary>
+	/// Š‚·‚é‚·‚×‚Ä‚ÌƒŠƒ\[ƒX‚ğ‰ğ•ú‚·‚é
+	/// </summary>
 	void Finalize();
 
 	/// <summary>

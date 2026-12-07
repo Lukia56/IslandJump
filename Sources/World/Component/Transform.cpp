@@ -157,9 +157,9 @@ Vector3 Transform::CalculateWorldScale() const
 Vector3 Transform::GetRotationAsDeg() const
 {
 	return Vector3(
-		Math::ToRadian(localRotation.x),
-		Math::ToRadian(localRotation.y),
-		Math::ToRadian(localRotation.z)
+		Math::ToDegree(localRotation.x),
+		Math::ToDegree(localRotation.y),
+		Math::ToDegree(localRotation.z)
 	);
 }
 

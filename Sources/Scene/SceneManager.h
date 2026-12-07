@@ -26,11 +26,20 @@ public:
 	/// シーン遷移の判定も行う
 	/// </summary>
 	void Update();
-
+	
+	/// <summary>
+	/// 衝突検知を行う前に呼ばれる
+	/// </summary>
 	void PhysicsUpdate();
-
+	
+	/// <summary>
+	/// 描画処理
+	/// </summary>
 	void Draw();
 
+	/// <summary>
+	/// ImGui等のデバッグ用描画処理
+	/// </summary>
 	void DebugDraw();
 
 private:
